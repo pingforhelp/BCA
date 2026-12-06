@@ -1,5 +1,3 @@
-# Semester 2
-
 - [Maths](#maths)
 - [OS](#os)
 - [DBMS](#dbms)
@@ -11,141 +9,19 @@
 - [Web Tech Lab](#web-tech-lab)
 - [Aptitude and Self-Management Skills](#aptitude-and-self-management-skills)
 
----
-
-## Maths
-
-Mathematics Foundation to Computer Science–II (MATH1411)
-Faculty: Rohini S · Room 705
-
-- Monday 13:00–14:00
-- Wednesday 13:00–14:00
-- Friday 08:00–09:00
-
-[Back to index](#index)
-
----
-
-## OS
-
-Operating Systems (CSCI1451)
-Faculty: T Uma Devi · Room 705
-
-- Monday 09:00–10:00
-- Tuesday 11:00–12:00
-- Friday 09:00–10:00
-
-[Back to index](#index)
-
----
-
-## DBMS
-
-Database Management Systems (CSCI1471)
-Faculty: Sai Shaktimayee Sahu · Room 705
-
-- Monday 14:00–15:00
-- Tuesday 12:00–13:00
-- Wednesday 11:00–12:00
-
-[Back to index](#index)
-
----
-
-## OOPS with C++
-
-Object Oriented Programming with C++ (CSCI1461)
-Faculty: K Vedavathi · Room 705
-
-- Monday 08:00–09:00
-- Wednesday 10:00–11:00
-- Thursday 09:00–10:00
-
-[Back to index](#index)
-
----
-
-## Fundamentals of Entrepreneurship
-
-IENT1051
-Faculty: Kolli Nithin Sai · Room 705
-
-- Tuesday 09:00–11:00
-
-[Back to index](#index)
-
----
-
-## The Indian Constitution
-
-POLS1052
-Faculty: Asifa Zunaidha F · Room 705
-
-- Tuesday 14:00–15:00
-
-[Back to index](#index)
-
----
-
-## OOPS with C++ Lab
-
-Object Oriented Programming with C++ Laboratory (CSCI1481)
-Faculty: K Vedavathi · Room 702
-
-- Thursday 13:00–15:00
-
-[Back to index](#index)
-
----
-
-## DBMS Lab
-
-Database Management System Laboratory (CSCI1491)
-Faculty: Sai Shaktimayee Sahu · Room 702
-
-- Thursday 10:00–12:00
-- Friday 10:00–12:00
-
-[Back to index](#index)
-
----
-
-## Web Tech Lab
-
-Web Technologies Laboratory (CSCI1501)
-Faculty: T Uma Devi · Room 702
-
-- Monday 10:00–12:00
-- Wednesday 08:00–10:00
-
-[Back to index](#index)
-
----
-
-## Aptitude and Self-Management Skills
-
-GCGC1001
-Faculty: not listed in the portal · Room 702
-
-- Friday 13:00–15:00
-
-[Back to index](#index)
 ## Maths
 
 **Unit 1: Logic and Methods of Proofs (9 Hrs)**
-- Propositions, logical operations (basic connectives), compound statements, construction of truth table, quantifiers, conditional statements, tautology, contradiction, contingency, logical equivalence. 
-- Conjunctive Normal Forms and Disjunctive Normal Forms (DNF).
-- Methods of proofs: Rules of inference for propositional logic, modus ponens, modus tollens, syllogism, proof by contradiction, Mathematical Induction.
+
+Propositions, logical operations (basic connectives), compound statements, construction of truth table, quantifiers, conditional statements, tautology, contradiction, contingency, logical equivalence. Conjunctive Normal Forms and Disjunctive Normal Forms (DNF). Methods of proofs: Rules of inference for propositional logic, modus ponens, modus tollens, syllogism, proof by contradiction, Mathematical Induction.
 
 **Unit 2: Algebraic Structures (9 Hrs)**
 
 Semi-group, Monoid, Group, Subgroup, Cyclic group.
 
 **Unit 3: Numerical Methods, Numerical Interpolation, Numerical Integration (9 Hrs)**
-- Numerical Methods: Concept and importance of errors in numerical methods. 
-- Solution of algebraic and transcendental equations: Bisection method and Newton-Raphson methods.
-- Numerical Interpolation: Newton's Forward and Newton's Backward interpolation formula and Lagrange's formula.
-- Numerical Integration: Trapezoidal rule and Simpson's 1/3 rule. Only formula and problem solving for all the topics mentioned above.
+
+Numerical Methods: Concept and importance of errors in numerical methods. Solution of algebraic and transcendental equations: Bisection method and Newton-Raphson methods. Numerical Interpolation: Newton's Forward and Newton's Backward interpolation formula and Lagrange's formula. Numerical Integration: Trapezoidal rule and Simpson's 1/3 rule. Only formula and problem solving for all the topics mentioned above.
 
 **Unit 4: Optimization Techniques (9 Hrs)**
 
@@ -161,19 +37,24 @@ Definition, Linear form, North-west corner method, Least cost method, Vogel's ap
 3. Taha Hamdy A., *Operations Research: An Introduction*, 8th ed., Pearson Prentice Hall, 2003.
 4. S. B. Singh, *Discrete Structures*, Khanna Book Publishing, 2023.
 
+**References**
+1. Kenneth H. Rosen and Kamala Krithivasan, *Discrete Mathematics and Its Applications*, McGraw Hill India, 2019.
+2. J. G. Chakravorty and P. Ghosh, *Linear Programming and Game Theory*, Moulik Library, 2017.
+3. J. K. Sharma, *Operations Research: Theory and Applications*, 4th ed., Macmillan Publishers, 2007.
+
 ## OS
 
 **Unit 1: Introduction, System Structures (9 Hrs)**
-- Working of Operating System (What operating systems do?), Computer System Architecture, Operating System structure, Operations, Computing Environments.
-- Operating System Services, User Operating System Interface, System Calls, Types of System Calls, System Programs, OS Design and Implementation.
+
+Working of Operating System (What operating systems do?), Computer System Architecture, Operating System structure, Operations, Computing Environments. Operating System Services, User Operating System Interface, System Calls, Types of System Calls, System Programs, OS Design and Implementation.
 
 **Unit 2: Process Management, CPU Scheduling (9 Hrs)**
 
 Process Concept, Process Scheduling, Operations On Processes, Inter-Process Communication. Basic concepts, Scheduling criteria, Scheduling algorithms.
 
 **Unit 3: Process Synchronization, Deadlock (9 Hrs)**
-- Background, Critical Section Problem, Peterson's Solution, Semaphores, Classic Problems of Synchronization. System Model, Deadlock Characterization
-- Methods for Handling Deadlock, Deadlock Prevention, Avoidance and Detection, Recovery from Deadlock.
+
+Background, Critical Section Problem, Peterson's Solution, Semaphores, Classic Problems of Synchronization. System Model, Deadlock Characterization, Methods for Handling Deadlock, Deadlock Prevention, Avoidance and Detection, Recovery from Deadlock.
 
 **Unit 4: Memory Management, Virtual Memory (9 Hrs)**
 
@@ -186,11 +67,15 @@ File concept, Access Methods, Directory and Disk Structure, File-System Mounting
 **Textbooks**
 1. Abraham Silberschatz, Peter B. Galvin, and Greg Gagne, *Operating System Concepts*, 9th ed., Wiley India Publication, 2013.
 
+**References**
+1. William Stallings, *Operating Systems: Internals and Design Principles*, 9th ed., Pearson, 2017.
+2. Andrew S. Tanenbaum and Herbert Bos, *Modern Operating Systems*, 5th ed., Pearson, 2015.
+
 ## DBMS
 
 **Unit 1: Introduction (9 Hrs)**
-- Database-Systems Applications, Purpose of Database Systems, View of Data, Database Languages
-- Relational Databases, Database Design, Object-based and Semi-structured Databases, Data Storage and Querying, Transaction Management, Data Mining and Analysis, Database Architecture, Database Users and Administrators, History of Database Systems.
+
+Database-Systems Applications, Purpose of Database Systems, View of Data, Database Languages, Relational Databases, Database Design, Object-based and Semi-structured Databases, Data Storage and Querying, Transaction Management, Data Mining and Analysis, Database Architecture, Database Users and Administrators, History of Database Systems.
 
 **Unit 2: Relational Model (9 Hrs)**
 
@@ -218,13 +103,12 @@ Features of Good Relational Design, Atomic Domains and Normalization, 1NF, 2NF, 
 ## OOPS with C++
 
 **Unit 1: Principles of Object-Oriented Programming (9 Hrs)**
-- Software Evolution, Procedure-Oriented vs. Object-Oriented Programming Paradigm, Basic Concepts of OOPs, Benefits of OOP, Features and Applications of OOP Structure of C++ program.
-- Tokens, Expressions and Control Structures: Introduction, Tokens, Keywords, Identifiers and Constants, Basic Data Types, User-Defined Data Types.
-- Derived Data Types and Sizes, Dynamic Initialization of Variables, Reference Variables, Scope Resolution Operator, Type Cast Operator, Expressions and their types.
+
+Software Evolution, Procedure-Oriented vs. Object-Oriented Programming Paradigm, Basic Concepts of OOPs, Benefits of OOP, Features and Applications of OOP, Structure of C++ program. Tokens, Expressions and Control Structures: Introduction, Tokens, Keywords, Identifiers and Constants, Basic Data Types, User-Defined Data Types, Derived Data Types and Sizes, Dynamic Initialization of Variables, Reference Variables, Scope Resolution Operator, Type Cast Operator, Expressions and their types.
 
 **Unit 2: Functions in C++ (9 Hrs)**
-- Function Prototype, Call by Reference, Inline Functions, Default Arguments, Const Arguments, Function Overloading, Library Functions.
-- Classes and Objects: Introduction, Specifying a Class, Making an Outside Function Inline, Arrays within a Class, Defining Member Functions, Memory Allocation for Objects, Array of Objects, Static Data Members, Static Member Functions, Friend Functions.
+
+Function Prototype, Call by Reference, Inline Functions, Default Arguments, Const Arguments, Function Overloading, Library Functions. Classes and Objects: Introduction, Specifying a Class, Making an Outside Function Inline, Arrays within a Class, Defining Member Functions, Memory Allocation for Objects, Array of Objects, Static Data Members, Static Member Functions, Friend Functions.
 
 **Unit 3: Constructor (9 Hrs)**
 
@@ -240,6 +124,9 @@ Introduction to Templates, Function Templates, Class Templates. Exception Handli
 
 **Textbooks**
 1. E. Balagurusamy, *Object-Oriented Programming in C++*, 7th ed., Tata McGraw Hill Publication, 2017.
+
+**References**
+1. M. T. Somashekara, D. S. Guru, H. S. Nagendraswamy, and K. S. Manjunatha, *Object-Oriented Programming with C++*, PHI Learning, 1st ed., 2012.
 
 ## Fundamentals of Entrepreneurship
 
@@ -397,6 +284,9 @@ Case-based analysis of constitutional issues, Application of Articles 19, 21, 21
 **Textbooks**
 1. E. Balagurusamy, *Object-Oriented Programming in C++*, 7th ed., 2017.
 
+**References**
+1. M. T. Somashekara, D. S. Guru, H. S. Nagendraswamy, and K. S. Manjunatha, *Object-Oriented Programming with C++*, PHI Learning, 1st ed., 2012.
+2. K. R. Venugopal, T. Ravishankar, and RajKumar, *Mastering C++*, 2nd ed., 2006.
 
 ## DBMS Lab
 
@@ -486,6 +376,13 @@ Supplies(SID, PID, qty, date_supplied)
 **Textbooks**
 1. Chris Bates, *Web Programming: Building Internet Applications*, 2nd ed., Wiley, 2007.
 2. Paul S. Wang and Sanda S. Katila, *An Introduction to Web Design plus Programming*, Thomson, 2007.
+
+**References**
+1. Elisabeth Robson and Eric Freeman, *Head First HTML and CSS*.
+2. David R. Brooks, *An Introduction to HTML and JavaScript: for Scientists and Engineers*, 2007.
+3. David Mercer, *Schaum's Easy Outline HTML*.
+4. Dr. Andy Williams, *WordPress for Beginners*.
+5. Brad Williams, David Damstra, and Hal Stern, *Professional WordPress*.
 
 ## Aptitude and Self-Management Skills
 
