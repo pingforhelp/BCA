@@ -1,3 +1,16 @@
+# Semester 2
+
+- [[#Maths|Maths]]
+- [[#OS|OS]]
+- [[#DBMS|DBMS]]
+- [[#OOPS with C++|OOPS with C++]]
+- [[#Fundamentals of Entrepreneurship|Fundamentals of Entrepreneurship]]
+- [[#The Indian Constitution|The Indian Constitution]]
+- [[#OOPS with C++ Lab|OOPS with C++ Lab]]
+- [[#DBMS Lab|DBMS Lab]]
+- [[#Web Tech Lab|Web Tech Lab]]
+- [[#Aptitude and Self-Management Skills|Aptitude and Self-Management Skills]]
+
 ## Maths
 
 **Unit 1: Logic and Methods of Proofs (9 Hrs)**
@@ -21,11 +34,15 @@ Linear programming: Introduction, LP formulation, Graphical method for solving L
 Definition, Linear form, North-west corner method, Least cost method, Vogel's approximation method, method for finding feasible solution, MODI method for finding optimum solution.
 
 **Textbooks**
-
 1. Kolman B., Busby R., and Ross S., *Discrete Mathematical Structures*, 6th ed., 2015.
 2. Sastry S. S., *Introductory Methods of Numerical Analysis*, 5th ed., 2022.
 3. Taha Hamdy A., *Operations Research: An Introduction*, 8th ed., Pearson Prentice Hall, 2003.
 4. S. B. Singh, *Discrete Structures*, Khanna Book Publishing, 2023.
+
+**References**
+1. Kenneth H. Rosen and Kamala Krithivasan, *Discrete Mathematics and Its Applications*, McGraw Hill India, 2019.
+2. J. G. Chakravorty and P. Ghosh, *Linear Programming and Game Theory*, Moulik Library, 2017.
+3. J. K. Sharma, *Operations Research: Theory and Applications*, 4th ed., Macmillan Publishers, 2007.
 
 ## OS
 
@@ -50,8 +67,11 @@ Background, Swapping, Contiguous memory allocation, Segmentation, Paging. Backgr
 File concept, Access Methods, Directory and Disk Structure, File-System Mounting, File Sharing. (8 hrs)
 
 **Textbooks**
-
 1. Abraham Silberschatz, Peter B. Galvin, and Greg Gagne, *Operating System Concepts*, 9th ed., Wiley India Publication, 2013.
+
+**References**
+1. William Stallings, *Operating Systems: Internals and Design Principles*, 9th ed., Pearson, 2017.
+2. Andrew S. Tanenbaum and Herbert Bos, *Modern Operating Systems*, 5th ed., Pearson, 2015.
 
 ## DBMS
 
@@ -78,6 +98,10 @@ Features of Good Relational Design, Atomic Domains and Normalization, 1NF, 2NF, 
 **Textbooks**
 1. Henry F. Korth and S. Sudarshan, *Database System Concepts*, 5th ed., McGraw-Hill Higher, 2006.
 
+**References**
+1. Raghu Ramakrishnan and Johannes Gehrke, *Database Management Systems*, 3rd ed.
+2. Ramez Elmasri and Shamkant B. Navathe, *Fundamentals of Database Systems*, 6th ed., 2011.
+
 ## OOPS with C++
 
 **Unit 1: Principles of Object-Oriented Programming (9 Hrs)**
@@ -101,8 +125,39 @@ Introduction, Defining Derived Classes, Single Inheritance, Multiple Inheritance
 Introduction to Templates, Function Templates, Class Templates. Exception Handling: Introduction, Basics of Exception Handling, Exception Handling Mechanism, Throwing Mechanism, Catching Mechanism, Re-throwing Exceptions, Specifying Exceptions.
 
 **Textbooks**
-
 1. E. Balagurusamy, *Object-Oriented Programming in C++*, 7th ed., Tata McGraw Hill Publication, 2017.
+
+**References**
+1. M. T. Somashekara, D. S. Guru, H. S. Nagendraswamy, and K. S. Manjunatha, *Object-Oriented Programming with C++*, PHI Learning, 1st ed., 2012.
+
+## Fundamentals of Entrepreneurship
+
+**Module 1: Entrepreneurial Process and Mindset (6 Hrs)**
+
+Introduction to Entrepreneurship, Pilot Your Purpose, Innovation, Risk-Taking and Value Creation, Myths around Entrepreneurship, Distinct Types of Entrepreneurship, Entrepreneurial vs. Managerial Mindset.
+
+**Module 2: Problem Identification and Ideation (6 Hrs)**
+
+Entrepreneurship Opportunity identification, Market and Need Analysis, Problem Discovery, Problem Statement Identification and definition, Evaluating and Selecting Ideas.
+
+**Module 3: Customer Discovery & Market Insights (6 Hrs)**
+
+Users and Buyers, Target Group and Persona, Customer Research Methods (People Shadowing, laddering etc.), Use Cases, Market Sizing & Segmentation, Customer Value Proposition.
+
+**Module 4: Solution Design (6 Hrs)**
+
+Principles of Effective Solution Design, Prototyping Methods and Tools, Building and Testing Prototypes, Gathering Feedback on Prototypes, Iterating and Refining Solutions, Building Minimum Viable solution.
+
+**Module 5: Crafting Your Venture Narrative (6 Hrs)**
+
+How you can launch a successful venture. Tell your venture story.
+
+**Textbooks**
+1. Eric Ries, *The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses*.
+
+**References**
+1. Blank, S. and Dorf, B., *The Startup Owner's Manual: The Step-by-Step Guide for Building a Great Company*, BookBaby, Pennsauken, 2012.
+2. Neck, Heidi, Greene, Patricia, and Brush, Candida, *Teaching Entrepreneurship: A Practice-Based Approach*, 2014.
 
 ## The Indian Constitution
 
@@ -127,11 +182,17 @@ Application of rights in governance and public policy, Equality vs justice: Arti
 Case-based analysis of constitutional issues, Application of Articles 19, 21, 21A and 51A in everyday contexts, Guided discussion and interpretation of real-life scenarios.
 
 **Textbooks**
-
 1. Granville Austin, *The Indian Constitution: Cornerstone of a Nation*, 2nd ed., Oxford University Press, 1999.
 2. Gautam Bhatia, *The Indian Constitution: Conversations with Power*, 1st ed., Harper Collins India, 2025.
 3. Madhav Khosla, *India's Founding Moment – The Constitution of a Most Surprising Democracy*, 1st ed., Harvard University Press, 2020.
 4. Ornit Shani and Rohit De, *Assembling India's Constitution: A New Democratic History*, 1st ed., Penguin Allen Lane, 2025.
+
+**References**
+1. Aakash Singh Rathore, *Ambedkar's Preamble: A Secret History of the Constitution of India*, 1st ed., Vintage Books, 2020.
+2. Anand Teltumbde, *Dalits and the Indian Constitution*, 1st ed., Speaking Tiger Books, 2025.
+3. Indira Jaising and Ritu Menon, *The Constitution Is My Home: Conversations on a Life in Law*, 1st ed., Harper Collins, 2026.
+4. Sunil Khilnani, Vikram Raghavan, and Arun Thiruvengadam, *Comparative Constitutionalism in South Asia*, 1st ed., OUP, 2013.
+5. Arun Thiruvengadam, *The Constitution of India: A Contextual Analysis*, 1st ed., Hart Publishing, 2017.
 
 ## OOPS with C++ Lab
 
@@ -153,6 +214,81 @@ Case-based analysis of constitutional issues, Application of Articles 19, 21, 21
     - A parameterized constructor that accepts values for length and breadth and initializes the corresponding data members.
     - A public member function `calculateArea()` that returns the area of the rectangle.
     - A public member function `display()` that prints the length, breadth, and area.
+15. Create a class named Complex that represents a complex number of the form `a + bi`.
+    - Private data members: `real` (int), `imag` (int)
+    - A constructor to initialize the values of real and imaginary parts.
+    - Overload the binary `+` operator to add two Complex objects and return the resulting Complex object.
+    - A member function `display()` to output the complex number in the format `a + bi`.
+16. Create a class Number with an integer attribute. Overload the unary `-` operator to negate the number.
+17. Create a class Book with attributes title, author, and price. Use a copy constructor to create a duplicate object and display the original and copied book details.
+18. Create a Rectangle class with multiple constructors:
+    - One with no parameters (default length and breadth)
+    - One with one parameter (square)
+    - One with two parameters (rectangle)
+19. Create a base class Person with attributes name and age. Derive a class Student with additional attributes rollNo and marks. Use single inheritance to input and display the details of a student.
+20. Create a class hierarchy for a Banking System using multi-level inheritance.
+    - Base class: `Person`
+        - Data members: `name`, `age`
+        - Member functions: `getDetails()`, `displayDetails()`
+    - Derived class: `Customer` (inherits from `Person`)
+        - Data members: `customerID`, `accountType`
+        - Member functions: `getCustomerDetails()`, `displayCustomerDetails()`
+    - Derived class: `Account` (inherits from `Customer`)
+        - Data members: `accountNumber`, `balance`
+        - Member functions: `deposit()`, `withdraw()`, `displayAccountDetails()`
+21. Create a class hierarchy for a Banking System using multiple inheritance.
+    - Class 1: `BankCustomer`
+        - Data members: `accountNumber`, `bankBalance`
+        - Member functions: `getBankDetails()`, `displayBankDetails()`
+    - Class 2: `TaxPayer`
+        - Data members: `PAN`, `annualIncome`
+        - Member functions: `getTaxDetails()`, `displayTaxDetails()`
+    - Derived class: `Person` (inherits from both `BankCustomer` and `TaxPayer`)
+        - Data members: `name`, `age`
+        - Member functions: `getPersonalDetails()`, `displayPersonalDetails()`, `calculateTax()` based on income (e.g., 10% if income > ₹5,00,000)
+22. Create a program to demonstrate Hierarchical Inheritance using a real-world example of a base class Employee and multiple derived classes: Manager, Engineer, and Intern.
+    - Base class: `Employee`
+        - Data members: `empID`, `name`, `department`
+        - Member functions: `getEmployeeDetails()`, `displayEmployeeDetails()`
+23. Design a C++ program for an Employee Performance Management System using Hybrid Inheritance.
+    - Base class: `Employee`
+        - Data members: `empID`, `name`, `designation`
+        - Member functions: `getEmployeeDetails()`, `displayEmployeeDetails()`
+    - Derived class 1: `Technical` (inherits from `Employee`)
+        - Data members: `techSkillScore`
+        - Member functions: `getTechScore()`, `displayTechScore()`
+    - Derived class 2: `Behavioral` (inherits from `Employee`)
+        - Data members: `behaviorScore`
+        - Member functions: `getBehaviorScore()`, `displayBehaviorScore()`
+    - Derived class: `Performance` (inherits from both `Technical` and `Behavioral`)
+        - Data members: `totalScore`, `rating`
+        - Member functions: `calculateTotalScore()`, `displayPerformance()`
+24. Design a program to demonstrate virtual inheritance through a university system where a person can be both a student and a teacher, and a ResearchScholar inherits from both but has only one identity as a person.
+    - Base class: `Person`
+        - Data members: `name`, `ID`
+        - Member functions: `getPersonDetails()`, `displayPersonDetails()`
+    - Derived class 1: `Student` (inherits virtually from `Person`)
+        - Data members: `course`, `year`
+        - Member functions: `getStudentDetails()`, `displayStudentDetails()`
+    - Derived class 2: `Teacher` (inherits virtually from `Person`)
+        - Data members: `subject`, `designation`
+        - Member functions: `getTeacherDetails()`, `displayTeacherDetails()`
+    - Derived class: `ResearchScholar` (inherits from both `Student` and `Teacher`)
+        - Data members: `researchTopic`, `supervisor`
+        - Member functions: `getResearchDetails()`, `displayFullDetails()`
+25. Create a template function `operate()` that performs addition, subtraction, and multiplication for different data types (int, float, double).
+26. Create a function template `findMax()` that returns the maximum of two values of any data type.
+27. Create a class template `Swapper<T>` with a function `swapValues()` that swaps two variables of type `T` using a temporary variable.
+28. Create a program that throws different types of exceptions (int, float, string) based on user input and catches them using multiple catch blocks.
+29. Write a program where an exception is thrown in a class method, caught, and then re-thrown to be caught again in `main()`.
+30. Create a custom exception class `InvalidInputException` and throw it if the user enters negative values for a bank deposit. Catch and display a custom error message.
+
+**Textbooks**
+1. E. Balagurusamy, *Object-Oriented Programming in C++*, 7th ed., 2017.
+
+**References**
+1. M. T. Somashekara, D. S. Guru, H. S. Nagendraswamy, and K. S. Manjunatha, *Object-Oriented Programming with C++*, PHI Learning, 1st ed., 2012.
+2. K. R. Venugopal, T. Ravishankar, and RajKumar, *Mastering C++*, 2nd ed., 2006.
 
 ## DBMS Lab
 
@@ -194,7 +330,6 @@ Supplies(SID, PID, qty, date_supplied)
 25. Change the city of supplier 'Vandana' to 'Goa'.
 
 **Textbooks**
-
 1. Christopher Allen, Simon Chatwin, Catherine A., *Introduction to Relational Databases and SQL Programming*.
 2. Rajiv Chopra, *Database Management System: A Practical Approach*, 4th ed., S. Chand, 2010.
 
@@ -243,6 +378,13 @@ Supplies(SID, PID, qty, date_supplied)
 **Textbooks**
 1. Chris Bates, *Web Programming: Building Internet Applications*, 2nd ed., Wiley, 2007.
 2. Paul S. Wang and Sanda S. Katila, *An Introduction to Web Design plus Programming*, Thomson, 2007.
+
+**References**
+1. Elisabeth Robson and Eric Freeman, *Head First HTML and CSS*.
+2. David R. Brooks, *An Introduction to HTML and JavaScript: for Scientists and Engineers*, 2007.
+3. David Mercer, *Schaum's Easy Outline HTML*.
+4. Dr. Andy Williams, *WordPress for Beginners*.
+5. Brad Williams, David Damstra, and Hal Stern, *Professional WordPress*.
 
 ## Aptitude and Self-Management Skills
 
