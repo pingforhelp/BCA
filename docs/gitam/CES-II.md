@@ -35,7 +35,7 @@ CE Marks Template
 
 ---
 
-# POL51052 – The Indian Constitution
+# POL51052 The Indian Constitution
 
 
 CE Marks Template
