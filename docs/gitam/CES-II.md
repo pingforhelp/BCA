@@ -25,6 +25,14 @@ CE Marks Template
 | 1 | Quiz-1 | 5 | 18-Jan-2027 | 25-Jan-2027 | 25-Jan-2027 |
 | 2 | Quiz-2 | 5 | 29-Mar-2027 | 09-Apr-2027 | 09-Apr-2027 |
 
+| Component | Marks |
+|---|---:|
+| Class Test | 10 |
+| Assignment | 5 |
+| Quiz | 10 |
+| **Total** | **25** |
+
+
 ---
 
 # POL51052 – The Indian Constitution
@@ -56,3 +64,12 @@ CE Marks Template
 | # | Name | Marks | Conduct From Date | Conduct To Date | Last Date to Post Marks |
 |---:|---|---:|---|---|---|
 | 1 | Academic Activity-1 | 20 | 07-Dec-2026 | 16-Apr-2027 | 16-Apr-2027 |
+
+
+| Component | Marks |
+|---|---:|
+| Quiz | 70 |
+| Class Participation | 10 |
+| Academic Activity | 20 |
+| **Total** | **100** |
+
